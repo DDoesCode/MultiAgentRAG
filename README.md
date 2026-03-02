@@ -1,10 +1,10 @@
-# 🤗 Multi-Agent RAG Pipeline — 100% Free HuggingFace Stack
+#  Multi-Agent RAG Pipeline — 100% Free HuggingFace Stack
 
 **Intelligent Enterprise Document Intelligence powered entirely by FREE resources.**
 
 ---
 
-## 🆓 Free Stack
+## Free Stack
 
 | Component | Free Resource | Notes |
 |-----------|--------------|-------|
